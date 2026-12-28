@@ -68,7 +68,11 @@ spec:
         fromName: "Steve Taylor"
         username: "steve@deployhub.com"
 
-    relscanner-job: {}
+    relscanner-job: 
+      concurrencyPolicy: "Forbid"
+      successfulJobsHistoryLimit: 3
+      failedJobsHistoryLimit: 3
+      startingDeadlineSeconds: 3600
 
     arangodb: {}
 
