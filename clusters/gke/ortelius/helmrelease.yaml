@@ -74,7 +74,9 @@ spec:
       failedJobsHistoryLimit: 3
       startingDeadlineSeconds: 3600
 
-    arangodb: {}
+    arangodb:
+      ingress:
+        managedCertName: arangodb-managed-cert-2
 
   valuesFrom:
     - kind: Secret
